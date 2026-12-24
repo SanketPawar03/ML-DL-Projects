@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+.venv/
+**/attendance.csv
+**/face_model.xml
+**/labels.npy
+Face-Based-Attendance-System/dataset/
+Face-Based-Attendance-System/sample_image.jpg
